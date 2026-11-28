@@ -10,6 +10,16 @@ Convert [LIVR (Language Independent Validation Rules)](https://livr-spec.org/) 2
 - **Extensible**: register custom rule handlers (`FieldSpec` hooks or `make_simple_rule`) and composite LIVR aliases via `LivrConverter`.
 - **Order-aware modifiers & `auto_trim`**: preserves modifier placement before vs. after validation rules and propagates `auto_trim=True` to nested structures.
 
+## Installation
+
+```bash
+# From PyPI (once published)
+uv add livr-to-pydantic
+
+# Or directly from GitHub
+uv add git+https://github.com/massimo-ua/livr-to-pydantic.git@v0.1.0
+```
+
 ## Quickstart
 
 ```python
